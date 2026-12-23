@@ -78,6 +78,8 @@ Start with the [Coder Registry](https://registry.coder.com/modules) for modules 
 - [Workspace access](https://coder.com/docs/user-guides/workspace-access) - Connect to Coder workspaces from VS Code, JetBrains, Cursor, Zed, code-server, and the CLI.
 - [coder/vscode-coder](https://github.com/coder/vscode-coder) - VS Code extension to open any Coder workspace with a single click. Also works in VS Code forks like Cursor, Windsurf, and Kiro.
 - [coder/coder-jetbrains-toolbox](https://github.com/coder/coder-jetbrains-toolbox) - JetBrains Toolbox plugin for Coder.
+- [digi-lab-io/neovim-coder](https://github.com/digi-lab-io/neovim-coder) - Neovim plugin that downloads the CLI, starts a workspace, and registers it as an SSH host.
+- [digi-lab-io/orca-coder](https://github.com/digi-lab-io/orca-coder) - Orca plugin to open Coder workspaces from the sidebar over SSH.
 - [Cursor module](https://registry.coder.com/modules/coder/cursor) - One-click launch button for Cursor IDE, with optional MCP server configuration.
 - [Zed module](https://registry.coder.com/modules/coder/zed) - One-click launch button for Zed, with optional settings and MCP context server configuration.
 - [Windsurf module](https://registry.coder.com/modules/coder/windsurf) - One-click launch button for the Windsurf Editor, with optional MCP server configuration.
